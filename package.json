@@ -66,7 +66,7 @@
     "@bemedev/dev-utils": "^1.5.0",
     "@types/node": "^26.4.0",
     "@vitest/coverage-v8": "^4.1.11",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "globals": "^17.11.0",
     "husky": "^9.1.7",
     "onchange": "^7.1.0",
